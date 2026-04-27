@@ -1,0 +1,71 @@
+Transaction_ID,Customer_Name,City,Product,Sales_Amount,Date
+TXN0001,Ahmed Ali,Giza ,Monitor,1200,4/5/2026
+TXN0002,Sara Mohamed,Alexandria,Mouse,7800,3/2/2026
+TXN0003,Omar Tarek,Giza ,Desk,2100,3/2/2026
+TXN0004,Mariam Hany,El Giza,Tablet,850,3/1/2026
+TXN0005,Youssef Nabil,cairo,Mouse,,3/1/2026
+TXN0006,Nour Eslam,Giza City,Mouse,1350,6/7/2026
+TXN0007,Mahmoud Khaled,Alexandria,Smartphone,3700,4/5/2026
+TXN0008,Salma Atef,Cairo,Keyboard,1350,6/7/2026
+TXN0009,Karim Walid,Alex,Printer,7800,3/4/2026
+TXN0010,Huda Sameh,Alex,Monitor,4300,6/7/2026
+TXN0011,Tamer Sherif,cairo,Headset,,4/5/2026
+TXN0012,Lina Osama,Cairo,Desk,560,3/2/2026
+TXN0013,Mostafa Adel,Giza,Monitor,2100,4/5/2026
+TXN0014,Reem Gamal,Giza ,SSD,925,3/4/2026
+TXN0015,Hossam Emad,cairo,Laptop,2600,3/4/2026
+TXN0016,Dalia Fathy,alexandria,Monitor,499,3/2/2026
+TXN0017,Khaled Anwar,Giza,Printer,,5/6/2026
+TXN0018,Rania Adel,Cairo City,Headset,925,3/4/2026
+TXN0019,Amr Hany,Giza ,Printer,1350,3/2/2026
+TXN0020,Heba Wael,Al Giza,Chair,1500,3/4/2026
+TXN0021,Sherif Magdy,Cairo City,Smartphone,6400,4/5/2026
+TXN0022,Mona Ashraf,Giza ,Desk,2100,3/4/2026
+TXN0023,Wael Samir,Giza ,Headset,,3/4/2026
+TXN0024,Dina Mostafa,Cairo,Headset,6400,4/5/2026
+TXN0025,Ahmed Reda,cairo,Mouse,3700,5/6/2026
+TXN0026,Yasmin Tarek,Alexandria,Chair,1450,6/7/2026
+TXN0027,Hassan Ali,Giza ,Smartphone,7800,4/5/2026
+TXN0028,Nada Sameh,Cairo City,Mouse,4200,4/5/2026
+TXN0029,Mohamed Fathy,Al Giza,Tablet,,6/7/2026
+TXN0030,Farah Khaled,Alex,Mouse,7800,7/8/2026
+TXN0031,Ayman Fares,cairo,Laptop,650,3/3/2026
+TXN0032,Nadia Mokhtar,Giza ,Keyboard,2600,6/7/2026
+TXN0033,Ola Samir,Al Giza,Monitor,6400,6/7/2026
+TXN0034,Basma Adel,Al Giza,Smartphone,,4/5/2026
+TXN0035,Peter Nabil,Giza City,Laptop,2600,3/2/2026
+TXN0036,Ghada Hossam,Giza ,Router,2200,5/6/2026
+TXN0037,Ramy Adel,CAIRO,Printer,780,3/3/2026
+TXN0038,Eman Khaled,giza,Laptop,4200,4/5/2026
+TXN0039,Mostafa Hussein,Giza City,Keyboard,999,3/2/2026
+TXN0040,Laila Samir,Alexandria,SSD,2999,6/7/2026
+TXN0041,Adel Ibrahim,Cairo,Mouse,,5/6/2026
+TXN0042,Mina Youssef,alexandria,Headset,6800,3/2/2026
+TXN0043,Aya Mahmoud,Giza,Tablet,1500,6/7/2026
+TXN0044,Rania Mostafa,Giza City,Monitor,2100,3/4/2026
+TXN0045,Kareem Saad,Cairo ,Router,6400,3/1/2026
+TXN0046,Maha Tarek,El Giza,Desk,925,3/2/2026
+TXN0047,Islam Adel,Alex,Laptop,1350,4/5/2026
+TXN0048,Noha Fathy,Giza ,Printer,,5/6/2026
+TXN0049,Salem Nasser,Cairo City,Chair,1450,6/7/2026
+TXN0050,Donia Walid,giza,Smartphone,3700,3/4/2026
+TXN0051,Bilal Hamed,Alexandria,Monitor,2200,3/2/2026
+TXN0052,Aya Gamal,CAIRO,Tablet,499,3/3/2026
+TXN0053,Aly Abdallah,Al Giza,Mouse,1200,3/2/2026
+TXN0054,Dina Sherif,Cairo,Desk,560,6/7/2026
+TXN0055,Taha Adel,Giza ,SSD,,4/5/2026
+TXN0056,Mervat Sami,Alex,Chair,7800,3/1/2026
+TXN0057,Ziad Mostafa,Alexandria,Keyboard,2100,3/2/2026
+TXN0058,Nourhan Adel,El Giza,Router,2999,5/6/2026
+TXN0059,Hany Fawzy,Cairo ,Mouse,650,6/7/2026
+TXN0060,Hala Samir,Giza City,Monitor,4300,7/8/2026
+TXN0061,Osama Nabil,alexandria,Laptop,3100,3/2/2026
+TXN0062,Sara Tarek,Cairo,Printer,,5/6/2026
+TXN0063,Yara Adel,Giza,Chair,999,3/4/2026
+TXN0064,Hazem Khaled,Cairo City,Headset,2600,6/7/2026
+TXN0065,Mai Ayman,Al Giza,SSD,1750,3/2/2026
+TXN0008,Salma Atef,Cairo,Keyboard,1350,6/7/2026
+TXN0015,Hossam Emad,cairo,Laptop,2600,3/4/2026
+TXN0029,Mohamed Fathy,Al Giza,Tablet,,6/7/2026
+TXN0034,Basma Adel,Al Giza,Smartphone,,4/5/2026
+TXN0053,Aly Abdallah,Al Giza,Mouse,1200,3/2/2026

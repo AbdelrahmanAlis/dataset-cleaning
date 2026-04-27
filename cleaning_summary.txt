@@ -1,0 +1,22 @@
+Cleaning Summary Report
+========================
+
+Original rows: 70
+Cleaned rows: 65
+
+Changes made:
+- Removed duplicate transaction records: 5
+- Filled missing sales amount values: 12
+- Standardized city names to: Cairo, Alexandria, Giza
+- Unified date format to: YYYY-MM-DD
+
+Original city variants found:
+Al Giza, Alex, Alexandria, CAIRO, Cairo, Cairo City, El Giza, Giza, Giza City, alexandria, cairo, giza
+
+Filling method:
+- Missing Sales_Amount values were filled using the median sales amount for the same Product.
+- If a product group had no valid amount, the overall median was used.
+
+Output files:
+- cleaned_sales_records.csv
+- cleaned_sales_records.xlsx
